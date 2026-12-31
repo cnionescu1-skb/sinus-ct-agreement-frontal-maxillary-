@@ -1,0 +1,25 @@
+{
+  "title": "Frontal and Maxillary Sinus CT Agreement Metrics",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Ionescu, Cristian-Norbert",
+      "orcid": "0009-0006-4460-3673",
+      "affiliation": "Doctoral School, George Emil Palade University of Medicine, Pharmacy, Science and Technology of Târgu Mureș, Târgu Mureș, Romania"
+    }
+  ],
+  "description": "<p>Selected Python evaluation functions for the manuscript <em>Deep Learning Segmentation and Quantitative Assessment of the Frontal and Maxillary Sinuses on Computed Tomography: Morphometry, Aeration and Opacification</em>, prepared for submission to <em>Diagnostics</em> (MDPI).</p><p>The software compares a model prediction with two readers and compares the readers with one another. It reports spatial agreement, cavity volume, asymmetry and CT attenuation separately for frontal and maxillary sinuses. This release contains synthetic examples and tests. No patient data, images, study masks, training or inference code, or model weights are distributed.</p><p>Please cite this software release if you use it in your research.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "keywords": [
+    "Computed tomography",
+    "Frontal sinus",
+    "Maxillary sinus",
+    "Segmentation agreement",
+    "Interobserver agreement",
+    "Volumetry",
+    "CT attenuation"
+  ]
+}
